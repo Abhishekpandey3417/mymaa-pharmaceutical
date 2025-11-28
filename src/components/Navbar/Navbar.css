@@ -1,0 +1,56 @@
+/* Desktop navbar links */
+.header-navLinks a {
+    border-radius: 100vh;
+    outline: none !important;
+    transition: all 200ms ease-in-out;
+    color: #313c7a; /* visible on white navbar */
+    font-family: 'Oswald';
+    padding: 0.5rem 1rem;
+}
+
+.header-navLinks a.active {
+    color: var(--color3);
+    font-weight: 600;
+}
+
+.header-navLinks a:hover {
+    color: var(--color3);
+    background-color: transparent;
+}
+
+/* Dropdown text fix (prevents white text issue) */
+.dropdown-content a,
+.dropdown-content li > a {
+    color: #313c7a !important;
+}
+
+.dropdown-content a:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #313c7a !important;
+}
+
+/* Mobile drawer active link */
+.drawerActiveLink li a.active {
+    background: rgba(0, 0, 0, 0.7) !important;
+    color: var(--color1) !important;
+    font-weight: 600;
+}
+
+/* Desktop and mobile breakpoints */
+.responsiveNavbar {
+    display: none !important;
+}
+
+@media (width < 1068px) {
+    .responsiveNavbar {
+        display: block !important;
+    }
+
+    .header-navLinks {
+        display: none !important;
+    }
+
+    .drawer-end {
+        display: block !important;
+    }
+}

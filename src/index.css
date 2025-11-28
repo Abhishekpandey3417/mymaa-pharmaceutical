@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+:root {
+  --color1: #03AED2;
+  --color2: #68D2E8;
+  --color3: #FDDE55;
+  --color4: #FEEFAD;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+
+}
+
+ul {
+  list-style-type: none;
+}
+
+input {
+  font-family: inherit;
+}
+
+img {
+  width: 100%;
+}
+
+.customContainer {
+  width: 85%;
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+#testimonials .splide__pagination__page.is-active {
+  background-color: var(--color1) !important;
+}
+
+@media (max-width: 1024px) {
+  .customContainer {
+    width: 90%;
+  }
+}
+
+@media (max-width: 568px) {
+  .customContainer {
+    width: 90%;
+  }
+}
